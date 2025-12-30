@@ -1,0 +1,22 @@
+{
+  "courses": [
+    {
+      "id": 1,
+      "name": "Loveking",
+      "price": 200,
+      "img": "/assets/1684587688554-01-01.jpeg"
+    },
+    {
+      "id": 2,
+      "name": "Nan Tha Leo",
+      "price": 199,
+      "img": "/assets/1687610574428-01.jpeg"
+    },
+    {
+      "id": 3,
+      "name": "Singam",
+      "price": 201,
+      "img": "/assets/1687687861789.jpg"
+    }
+  ]
+}
